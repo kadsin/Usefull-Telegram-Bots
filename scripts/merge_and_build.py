@@ -813,6 +813,12 @@ CATALOG = [
                 "tags": ["Reminders", "Time Zones", "Groups"]
             },
             {
+                "name": "CooToDo",
+                "handle": "cootodo_bot",
+                "desc": "Turns plain messages in English, Persian, or Russian into timed reminders in private chats, groups, and channels, with Jalali calendar support.",
+                "tags": ["Reminders", "NLP", "Productivity", "Jalali"]
+            },
+            {
                 "name": "SplitTabs",
                 "handle": "SplitTabsBot",
                 "desc": "Keeps the group's tab in the chat, so everyone sees who paid and who owes whom. Free to use, with an optional upgrade paid in Telegram Stars.",

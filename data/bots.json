@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 471,
+    "total_bots": 472,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -2024,6 +2024,17 @@
             "Reminders",
             "Time Zones",
             "Groups"
+          ]
+        },
+        {
+          "name": "CooToDo",
+          "handle": "cootodo_bot",
+          "desc": "Turns plain messages in English, Persian, or Russian into timed reminders in private chats, groups, and channels, with Jalali calendar support.",
+          "tags": [
+            "Reminders",
+            "NLP",
+            "Productivity",
+            "Jalali"
           ]
         },
         {
